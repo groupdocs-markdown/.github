@@ -37,6 +37,22 @@
 
 - [GroupDocs.Markdown for .NET Code Examples](https://github.com/groupdocs-markdown/GroupDocs.Markdown-for-.NET)
 
+## MCP Server for AI Agents (Claude, Cursor, Copilot)
+Let AI agents turn PDF, Word, Excel, EPUB and 20+ other formats into clean Markdown through the GroupDocs engine — **locally over MCP**; no uploads, no cloud, works in evaluation mode out of the box and with your existing license.
+* **[GroupDocs.Markdown.Mcp](https://github.com/groupdocs-markdown/GroupDocs.Markdown.Mcp)**: The MCP server (MIT) — one-click IDE install buttons, Docker image, NuGet tool.
+* **[GroupDocs.Mcp.Installer](https://github.com/groupdocs/GroupDocs.Mcp.Installer)**: Cross-platform installer — wizard, per-client registration (Claude Desktop, Claude Code, VS Code, VS 2022, Cursor, Windsurf, Cline, Codex), and post-install verification.
+* **[GroupDocs.Markdown.Mcp.Tests](https://github.com/groupdocs-markdown/GroupDocs.Markdown.Mcp.Tests)**: Integration suite that verifies every published release on Linux/macOS/Windows.
+
+```bash
+# Install and run in one command (.NET 10), then just ask your agent:
+dnx GroupDocs.Markdown.Mcp --yes
+```
+
+> "Convert report.pdf to Markdown."
+> "Convert pages 1-3 of contract.pdf to Markdown, text only."
+
+🌐 [Product page](https://products.groupdocs.com/markdown/mcp/) · 📘 [MCP documentation](https://docs.groupdocs.com/markdown/mcp/) · 📦 [NuGet](https://www.nuget.org/packages/GroupDocs.Markdown.Mcp) · 🐳 [Docker](https://github.com/orgs/groupdocs-markdown/packages/container/package/markdown-net-mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.groupdocs-markdown/groupdocs-markdown-mcp) · [All GroupDocs MCP servers](https://docs.groupdocs.com/total/mcp/servers/)
+
 ## Resources
 
 - Product Home: https://products.groupdocs.com/markdown/
